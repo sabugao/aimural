@@ -1,0 +1,102 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T20:10-03:00",
+ "stories": [
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "dek": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-11-30T07:17-03:00"
+  },
+  {
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "dek": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-11-30T10:14-03:00"
+  },
+  {
+   "title": "Anthropic to announce it has cracked advanced data protection encryption",
+   "dek": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security?",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-11-30T15:30-03:00"
+  },
+  {
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "dek": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "published": "2026-11-30T14:22-03:00"
+  },
+  {
+   "title": "Anthropic cria regra para impedir que sua IA se desenvolva muito rápido",
+   "dek": "Empresa vai esperar 14 dias antes de usar cada nova versão de sua inteligência artificial para ajudar a criar a seguinte; Anthropic também adiou em pelo menos seis semanas o desenvolvimento de seu…",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/anthropic-impoe-espera-de-14-dias-para-evitar-que-ia-acelere-o-proprio-desenvolvimento.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-11-30T13:16-03:00"
+  },
+  {
+   "title": "UK's Burnham confirms AI enabled hack on government - video",
+   "dek": "The UK's prime minister Andy Burnham confirmed on Monday that a hack on the Department for Work and Pensions’ IT systems was enabled by AI.",
+   "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-11-30T17:42-03:00"
+  },
+  {
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "dek": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"ac",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-11-30T12:15-03:00"
+  },
+  {
+   "title": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
+   "dek": "Especialistas investigam alegações de um possível uso de IA para quebra do RSA-2048, um dos principais padrões usados para proteger dados na internet.",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-11-30T14:06-03:00"
+  },
+  {
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "dek": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-11-30T12:45-03:00"
+  },
+  {
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "dek": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-11-30T11:11-03:00"
+  },
+  {
+   "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+   "dek": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the ",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-11-30T16:48-03:00"
+  },
+  {
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "dek": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "published": "2026-11-30T15:19-03:00"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T04:37-03:00",
+ "stories": [
+  {
+   "title": "Anthropic avança em pesquisa sobre criptografia, mas não ameaça segurança de dados",
+   "dek": "A Anthropic divulgou na segunda-feira (30) os resultados de seus trabalhos mais recentes em criptografia, o que representa um avanço, mas sem os riscos para os dados que foram objeto de alerta dos…",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-avanca-em-pesquisa-sobre-criptografia-mas-nao-ameaca-seguranca-de-dados.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-01T11:51-03:00"
+  },
+  {
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "dek": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-02T01:40-03:00"
+  },
+  {
+   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "dek": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+   "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "source": "Wired",
+   "lang": "en",
+   "published": "2026-12-01T14:35-03:00"
+  },
+  {
+   "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+   "dek": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-01T23:38-03:00"
+  },
+  {
+   "title": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
+   "dek": "The Tamagotchi-like AI device comes with a year of free cellular service.",
+   "url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
+   "source": "Engadget",
+   "lang": "en",
+   "published": "2026-12-01T15:45-03:00"
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "dek": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-01T18:31-03:00"
+  },
+  {
+   "title": "Nvidia anuncia supercomputador para data centers no espaço",
+   "dek": "A Nvidia revelou um supercomputador compacto para data centers espaciais antes de sua conferência de desenvolvedores GTC, em Washington, nesta terça-feira (1) -no mesmo dia em que o presidente-executi",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-anuncia-supercomputador-para-data-centers-no-espaco.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-01T15:29-03:00"
+  },
+  {
+   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+   "dek": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a world-first AI test th",
+   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-02T03:00-03:00"
+  },
+  {
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "dek": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-01T16:35-03:00"
+  },
+  {
+   "title": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+   "dek": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in ",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-02T04:00-03:00"
+  },
+  {
+   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "dek": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-02T04:15-03:00"
+  },
+  {
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "dek": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt…",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-01T15:59-03:00"
+  }
+ ]
+}

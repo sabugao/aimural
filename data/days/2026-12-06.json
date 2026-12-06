@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T15:35-03:00",
+ "stories": [
+  {
+   "title": "Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
+   "dek": "John Ratcliffe citou a legislação chinesa, que prevê a colaboração de cidadãos com os serviços de inteligência do país, mas não confirmou diretamente os vínculos de Alice Huang com a espionagem de Pequim.",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-06T09:18-03:00"
+  },
+  {
+   "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+   "dek": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
+   "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-05T10:49-03:00"
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "dek": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-05T16:49-03:00"
+  },
+  {
+   "title": "Como transformar um roteiro em vídeo para o YouTube usando IA?",
+   "dek": "",
+   "url": "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/",
+   "source": "Canaltech",
+   "lang": "pt",
+   "published": "2026-12-06T14:00-03:00"
+  },
+  {
+   "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+   "dek": "Exclusive: Campaigners claim local council erred by failing to carry out environmental impact assessment Plans for a major datacentre near the M1 in Bedfordshire are facing a legal challenge from camp",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-06T10:00-03:00"
+  },
+  {
+   "title": "A Guerra do Futuro já chegou ao Brasil",
+   "dek": "O perfil das guerras mudou com a inteligência artificial e essas mudanças já estão sendo sentidas no Brasil.",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/a-guerra-do-futuro-ja-chegou-ao-brasil.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-06T14:00-03:00"
+  },
+  {
+   "title": "UK business secretary rejects calls for new law to regulate AI",
+   "dek": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligen",
+   "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-06T07:28-03:00"
+  },
+  {
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "dek": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-06T13:32-03:00"
+  },
+  {
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "dek": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads.",
+   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "source": "Wired",
+   "lang": "en",
+   "published": "2026-12-06T09:00-03:00"
+  },
+  {
+   "title": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+   "dek": "Em poucos anos, a empresa fabricante de chips cresceu até se tornar uma das empresas de tecnologia mais importantes do mundo.",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-06T03:00-03:00"
+  },
+  {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "dek": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-05T19:46-03:00"
+  },
+  {
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "dek": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "source": "Wired",
+   "lang": "en",
+   "published": "2026-12-05T10:00-03:00"
+  }
+ ]
+}

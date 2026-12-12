@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-12T00:04-03:00",
+ "generated": "2026-12-12T08:42-03:00",
  "stories": [
   {
    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
@@ -19,20 +19,20 @@
    "published": "2026-12-11T16:00-03:00"
   },
   {
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "dek": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "lang": "en",
-   "published": "2026-12-11T08:15-03:00"
-  },
-  {
    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
    "dek": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks t",
    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
    "source": "The Guardian",
    "lang": "en",
-   "published": "2026-12-11T19:48-03:00"
+   "published": "2026-12-12T00:13-03:00"
+  },
+  {
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "dek": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-11T18:49-03:00"
   },
   {
    "title": "AI risks need checking before tech is deployed, not after | Letters",
@@ -51,12 +51,12 @@
    "published": "2026-12-11T16:54-03:00"
   },
   {
-   "title": "OCDE diz que uso precoce da IA eleva produtividade, mas amplia divisão entre países",
-   "dek": "A IA ( inteligência artificial ) já está aumentando a produtividade apesar da baixa adoção no ambiente de trabalho até o momento, afirmou a OCDE (Organização para a Cooperação e Desenvolvimento Econôm",
-   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ocde-diz-que-uso-precoce-da-ia-eleva-produtividade-mas-amplia-divisao-entre-paises.shtml",
-   "source": "Folha de S.Paulo",
+   "title": "Claude ou Cloud? A confusão com o nome da IA que mais cresce nas buscas",
+   "dek": "Nome do assistente da Anthropic entrou no ranking de pesquisas em alta do Google no Brasil em 2026, mas a semelhança com um termo da computação pode gerar dúvidas.",
+   "url": "https://exame.com/inteligencia-artificial/claude-ou-cloud-a-confusao-com-o-nome-da-ia-que-mais-cresce-nas-buscas/",
+   "source": "Exame",
    "lang": "pt",
-   "published": "2026-12-11T15:54-03:00"
+   "published": "2026-12-12T04:01-03:00"
   },
   {
    "title": "Laboratório chinês restringe modelo de IA por riscos à segurança cibernética",
@@ -67,12 +67,12 @@
    "published": "2026-12-11T11:35-03:00"
   },
   {
-   "title": "Inteligência artificial detecta 100% dos casos confirmados de câncer de rim em estudo",
-   "dek": "Ferramenta analisou exames de quase 4 mil pessoas e identificou uma massa renal de 2,3 cm que havia passado despercebida no rastreamento original",
-   "url": "https://exame.com/ciencia/inteligencia-artificial-detecta-100-dos-casos-confirmados-de-cancer-de-rim-em-estudo/",
-   "source": "Exame",
+   "title": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
+   "dek": "",
+   "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-minis-agentes-de-ia-com-e-mail-proprio-para-trabalhar-em-equipe/",
+   "source": "Canaltech",
    "lang": "pt",
-   "published": "2026-12-11T15:43-03:00"
+   "published": "2026-12-11T08:03-03:00"
   },
   {
    "title": "Why dim software factories are the way forward",

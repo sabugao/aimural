@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T16:48-03:00",
+ "stories": [
+  {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "dek": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-16T16:05-03:00"
+  },
+  {
+   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "dek": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and ",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-16T12:25-03:00"
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "dek": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-16T14:39-03:00"
+  },
+  {
+   "title": "Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
+   "dek": "Relator da proposta, deputado Aguinaldo Ribeiro (PP-PB), sinalizou mudanças no projeto aprovado pelo Senado em 2024, mas ainda não divulgou seu parecer com a nova proposta.",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-16T14:20-03:00"
+  },
+  {
+   "title": "OpenAI diz ter resolvido problema matemático de US$ 1 milhão",
+   "dek": "A OpenAI afirmou nesta terça-feira (16) que um de seus modelos de IA ( inteligência artificial ) demonstrou a conjectura de Beal, um importante problema matemático que oferece um prêmio de US$ 1…",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-diz-ter-resolvido-problema-matematico-de-us-1-milhao.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-16T11:11-03:00"
+  },
+  {
+   "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+   "dek": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Lan",
+   "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-16T08:08-03:00"
+  },
+  {
+   "title": "Meta lança Muse na Índia para fazer tarefas cotidianas após veto de uso de IA no WhatsApp",
+   "dek": "A Meta lançou nesta quarta-feira (16), na Índia, seu agente de IA Muse, uma ferramenta capaz de fazer compras, reservar viagens e enviar emails pelos usuários por meio de um aplicativo e do WhatsApp e",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/meta-lanca-muse-na-india-para-fazer-tarefas-cotidianas-apos-veto-de-uso-de-ia-no-whatsapp.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-16T11:20-03:00"
+  },
+  {
+   "title": "Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
+   "dek": "Este é o maior acordo sob a Lei de Proteção à Privacidade Online das Crianças.",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-16T14:06-03:00"
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "dek": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely.",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-16T12:45-03:00"
+  },
+  {
+   "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+   "dek": "It appears he may have had at least two other affairs that he didn't disclose to Congress.",
+   "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+   "source": "Engadget",
+   "lang": "en",
+   "published": "2026-12-16T15:02-03:00"
+  },
+  {
+   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+   "dek": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artifici",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-16T15:39-03:00"
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "dek": "The internet has never been busier, but at the same time it feels awfully lonely out there.",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "published": "2026-12-16T11:00-03:00"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T13:19-03:00",
+ "stories": [
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "dek": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-16T14:39-03:00"
+  },
+  {
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "dek": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-16T15:30-03:00"
+  },
+  {
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "dek": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that the",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-16T10:13-03:00"
+  },
+  {
+   "title": "Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
+   "dek": "Mulheres venceram nas três categorias da premiação com projetos que usam IA para ensinar programação a pessoas cegas, facilitar a comunicação de crianças com autismo e avaliar a interação de…",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-16T16:00-03:00"
+  },
+  {
+   "title": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
+   "dek": "",
+   "url": "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/",
+   "source": "Canaltech",
+   "lang": "pt",
+   "published": "2026-12-17T11:01-03:00"
+  },
+  {
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "dek": "Experts explain why open models don’t work quite like open source software.",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "source": "Ars Technica",
+   "lang": "en",
+   "published": "2026-12-17T09:00-03:00"
+  },
+  {
+   "title": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
+   "dek": "Ferramenta foi testada por pesquisadores e também encontrou 140 vulnerabilidades desconhecidas no Chromium, projeto que serve de base ao Chrome.",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-17T08:59-03:00"
+  },
+  {
+   "title": "Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
+   "dek": "Relator da proposta, deputado Aguinaldo Ribeiro (PP-PB), sinalizou mudanças no projeto aprovado pelo Senado em 2024, mas ainda não divulgou seu parecer com a nova proposta.",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-16T14:20-03:00"
+  },
+  {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "dek": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-16T23:23-03:00"
+  },
+  {
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "dek": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-16T18:15-03:00"
+  },
+  {
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "dek": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-17T00:28-03:00"
+  },
+  {
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "dek": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-17T10:33-03:00"
+  }
+ ]
+}

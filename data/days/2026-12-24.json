@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T14:04-03:00",
+ "stories": [
+  {
+   "title": "CEO da OpenAI propõe criação de agência federal nos EUA para limitar IA",
+   "dek": "Sam Altman , CEO da OpenAI , afirmou que defende a criação de uma agência federal vinculada ao governo dos Estados Unidos para limitar a capacidade dos modelos mais poderosos de inteligência artificial .",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-openai-propoe-criacao-de-agencia-federal-nos-eua-para-limitar-ia.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-23T19:53-03:00"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "dek": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-23T09:36-03:00"
+  },
+  {
+   "title": "China ameaça retaliar se EUA restringirem exportação de chips de IA",
+   "dek": "China ameaça adotar contramedidas se Trump sancionar projeto dos EUA que amplia restrições à exportação de chips de IA O post China ameaça retaliar se EUA restringirem exportação de chips de IA aparec",
+   "url": "https://olhardigital.com.br/2026/12/24/pro/china-ameaca-retaliar-se-eua-restringirem-exportacao-de-chips-de-ia/",
+   "source": "Olhar Digital",
+   "lang": "pt",
+   "published": "2026-12-24T12:39-03:00"
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "dek": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they were",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-24T07:50-03:00"
+  },
+  {
+   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "dek": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI.",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+   "source": "Wired",
+   "lang": "en",
+   "published": "2026-12-24T08:00-03:00"
+  },
+  {
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "dek": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should'",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-23T09:30-03:00"
+  },
+  {
+   "title": "Singapore plans charges against Megaspeed",
+   "dek": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+   "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+   "source": "Engadget",
+   "lang": "en",
+   "published": "2026-12-24T13:13-03:00"
+  },
+  {
+   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+   "dek": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public",
+   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-24T14:00-03:00"
+  },
+  {
+   "title": "OpenAI mira varejo físico com vagas que pagam até US$ 423 mil, diz site",
+   "dek": "Dona do ChatGPT busca profissionais para estruturar sua operação comercial antes da estreia do dispositivo desenvolvido com Jony Ive, ex-designer da Apple",
+   "url": "https://exame.com/inteligencia-artificial/openai-mira-varejo-fisico-com-vagas-que-pagam-ate-us-423-mil-diz-site/",
+   "source": "Exame",
+   "lang": "pt",
+   "published": "2026-12-24T08:29-03:00"
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "dek": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-24T10:08-03:00"
+  },
+  {
+   "title": "AI is giving people an extreme case of future shock",
+   "dek": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "published": "2026-12-24T07:00-03:00"
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "dek": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-24T13:01-03:00"
+  }
+ ]
+}

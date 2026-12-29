@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T14:46-03:00",
+ "stories": [
+  {
+   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+   "dek": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini A",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-29T13:12-03:00"
+  },
+  {
+   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "dek": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "source": "Engadget",
+   "lang": "en",
+   "published": "2026-12-29T13:40-03:00"
+  },
+  {
+   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+   "dek": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labo",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-29T07:09-03:00"
+  },
+  {
+   "title": "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+   "dek": "Audiência está marcada para 9 de fevereiro e reunirá cinco dos principais executivos do setor de tecnologia.",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-29T14:36-03:00"
+  },
+  {
+   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "dek": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammat",
+   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-29T14:00-03:00"
+  },
+  {
+   "title": "Como a IA da Pax ajudou a polícia a esclarecer mais de 9 mil casos",
+   "dek": "Empresa brasileira desenvolveu uma plataforma que integra informações de diferentes sistemas públicos para agilizar investigações e ampliar a produtividade dos policiais",
+   "url": "https://exame.com/tecnologia/como-a-ia-da-pax-ajudou-a-policia-a-esclarecer-mais-de-9-mil-casos/",
+   "source": "Exame",
+   "lang": "pt",
+   "published": "2026-12-29T11:40-03:00"
+  },
+  {
+   "title": "O que não colar no chatbot da empresa: os dados que podem expor o seu negócio e a sua carreira",
+   "dek": "Dados pessoais, senhas e planos estratégicos exigem cuidado mesmo em ferramentas corporativas; veja como usar a IA sem expor informações",
+   "url": "https://exame.com/inteligencia-artificial/o-que-nao-colar-no-chatbot-da-empresa-os-dados-que-podem-expor-o-seu-negocio-e-a-sua-carreira/",
+   "source": "Exame",
+   "lang": "pt",
+   "published": "2026-12-29T11:31-03:00"
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "dek": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-29T10:57-03:00"
+  },
+  {
+   "title": "Aplicativo chinês de relacionamentos com IA barrado pela Apple é avaliado em US$ 1 bi",
+   "dek": "O aplicativo chinês Tipsy Chat, que permite interagir com personagens virtuais criados por inteligência artificial , dobrou seu valor de mercado para mais de US$ 1 bilhão em uma rodada de investimento",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/aplicativo-chines-de-companhia-por-ia-barrado-pela-apple-e-avaliado-em-us-1-bilhao.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-29T11:05-03:00"
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "dek": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-29T13:05-03:00"
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "dek": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors…",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-29T12:45-03:00"
+  },
+  {
+   "title": "The Worst Hacks of 2026",
+   "dek": "Secret AI agent breaches! US water utilities under attack! The fridges!",
+   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+   "source": "Wired",
+   "lang": "en",
+   "published": "2026-12-29T07:00-03:00"
+  }
+ ]
+}

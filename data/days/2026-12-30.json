@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T14:29-03:00",
+ "stories": [
+  {
+   "title": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
+   "dek": "Alexandr Wang, chefe de inteligência artificial da empresa, afirmou que foi 'uma estúpidez' e 'errado', mas que trechos do discurso foram tirados de contexto.",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/diretor-da-meta-pede-desculpas-apos-chamar-humanos-de-retardados-e-dizer-que-ia-vai-substitui-los.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-30T09:41-03:00"
+  },
+  {
+   "title": "Google afirma que hacker acessou códigos de dois modelos de IA",
+   "dek": "Segundo a empresa, não há indícios de acesso a dados de usuários.",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
+   "source": "g1",
+   "lang": "pt",
+   "published": "2026-12-30T08:08-03:00"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "dek": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "lang": "en",
+   "published": "2026-12-30T07:47-03:00"
+  },
+  {
+   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "dek": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zucker",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-29T15:11-03:00"
+  },
+  {
+   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "dek": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with ",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-30T08:46-03:00"
+  },
+  {
+   "title": "Gastos com IA devem fazer cinco big techs superar o restante do S&P 500",
+   "dek": "Wall Street aposta que cinco gigantes americanas de tecnologia vão desembolsar, juntas, US$ 1,2 trilhão (R$ 6,77 trilhões) em investimentos de capital em 2027.",
+   "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml",
+   "source": "Folha de S.Paulo",
+   "lang": "pt",
+   "published": "2026-12-30T11:05-03:00"
+  },
+  {
+   "title": "AI agents could be tasked with running disinformation drives, experts warn",
+   "dek": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspi",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": "2026-12-30T05:00-03:00"
+  },
+  {
+   "title": "Anthropic admite que Claude também coletava dados de celulares",
+   "dek": "Empresa diz que interrompeu a coleta de informações em dispositivos Android e iOS.",
+   "url": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
+   "source": "Tecnoblog",
+   "lang": "pt",
+   "published": "2026-12-30T09:16-03:00"
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "dek": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-30T12:27-03:00"
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "dek": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-29T20:23-03:00"
+  },
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "dek": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "2026-12-29T17:15-03:00"
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "dek": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge",
+   "lang": "en",
+   "published": "2026-12-29T10:57-03:00"
+  }
+ ]
+}
